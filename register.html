@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Emergency Site</title>
+  </head>
+
+  <body id="register">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> FORSIDE </a>
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">HJÆLP</a></li>
+          <li><a class="menuItem" href="register.html">Økonomisk overblik</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <h1>FÅ OVERBLIK OVER DIT RÅDIGHEDSBELØB</h1>
+      <section id="form-section">
+        <article id="form-info">
+          <h2>Indkomst</h2>
+        </article>
+
+        <form id="webform">
+          <label for="su">
+            <p>SU:</p>
+            <input type="number" id="su" name="su" />
+            kr.
+          </label>
+
+          <label for="andenindkomst">
+            <p>Anden indkomst:</p>
+            <input type="number" id="andenindkomst" name="andenindkomst" />
+            kr.
+          </label>
+
+          <h2>Faste udgifter</h2>
+          <!-- <article>
+          <p class="placeholder">Opsummering</p>
+        </article> -->
+
+          <label for="husleje">
+            <p>Husleje:</p>
+            <input type="number" id="husleje" name="husleje" />
+            kr.
+          </label>
+          <label for="transport">
+            <p>Transport:</p>
+            <input type="number" id="transport" name="transport" />
+            kr.
+          </label>
+          <label for="forsik">
+            <p>Forsikringer:</p>
+            <input type="number" id="forsik" name="forsik" />
+            kr.
+          </label>
+          <label for="inter">
+            <p>Internet:</p>
+            <input type="number" id="inter" name="inter" />
+            kr.
+          </label>
+          <label for="tlf">
+            <p>Telefon:</p>
+            <input type="number" id="tlf" name="tlf" />
+            kr.
+          </label>
+          <label for="stream">
+            <p>Streaming:</p>
+            <input type="number" id="stream" name="stream" />
+            kr.
+          </label>
+          <label for="andet">
+            <p>Andet:</p>
+            <input type="number" id="andet" name="andet" />
+            kr.
+          </label>
+
+          <article>
+            <button>Udregn</button>
+          </article>
+        </form>
+      </section>
+      <section id="form-summary">
+        <h2>Dit rådighedsbeløb: <span></span></h2>
+      </section>
+    </main>
+    <footer>
+      <nav>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="js/form.js"></script>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+#head-txt {
+  fill: rgb(54, 54, 54);
+}
+.info-graphic,
+.info-text {
+  /* background-color: var(--color-info-bg); */
+  background-color: #ffffff;
+  padding: 20px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-radius: 0.75rem;
+}
+
+.info-graphic {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-radius: 0.75rem;
+  margin: 60px auto 80px auto;
+  padding: 1rem;
+}
+
+.info-text {
+}
+
+.info-text h2 {
+  line-height: 3rem;
+  text-align: center;
+  background-color: var(--color-headline-bg);
+  /* color: var(--color-text); */
+  color: white;
+  margin-bottom: 1rem;
+}
+.info-text h3 {
+  font-size: 0.8rem;
+  line-height: 0.8rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 0;
+}
+.info-text > *:not(:first-child) {
+  margin: 0 clamp(1rem, 10%, 7rem);
+}
+.info-text p {
+  font-size: 0.8rem;
+  line-height: 1.3;
+  margin: 0 0 1.2rem 0;
+  padding: 0;
+}
+.info-box {
+  padding: 1.5rem 1rem 0.5rem 1rem;
+  /* background-color: var(--color-card-bg); */
+}
+
+/* .info-box:nth-of-type(2n) {
+  background-color: var(--color-card-bg-inverted);
+} */
+
+#nødguide:hover,
+#tips:hover,
+#budget:hover {
+  cursor: pointer;
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15rem;
+  margin: 1.5rem;
+}
+
+/* knapper over infografik */
+.btns > button {
+  padding: 8px 30px;
+  border-radius: 0.75rem;
+  border: none;
+  background-color: #e5e4d3;
+}
+
+.btns > button:hover {
+  outline: 2px solid black;
+  background-color: #e5e4d3;
+  cursor: pointer;
+}
+
+.btns > button:focus {
+  outline: 2px solid black;
+  background-color: #e5e4d3;
+}
+
+/* accordion på do's and dont's */
+
+details {
+  outline: 2px solid black;
+}
+
+summary {
+  background: #e5e4d3;
+  cursor: pointer;
+  padding: 1rem;
+  color: black;
+  font-weight: bold;
+}
+
+.content-infobox {
+  padding: 1rem;
+}
+
+.content-infobox li {
+  margin-left: 1rem;
+  padding: 0.5rem;
+}
+
+/* paragraf over infografik */
+
+.text_over_infographic {
+  margin: 40px 0 20px 0;
+  padding: 25px 30px;
+  font-size: 30px;
+  background-color: #ffffff;
+  width: calc(80% - 7rem);
+  margin-left: 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hide-details details {
+  display: none;
+}

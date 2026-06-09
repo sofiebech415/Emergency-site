@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/forside.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Emergency Site</title>
+  </head>
+
+  <body id="frontpage">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> FORSIDE </a>
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">HJÆLP</a></li>
+          <li><a class="menuItem" href="register.html">Økonomisk overblik</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="frontpage">
+      <!-- header sektion med logo -->
+      <div id="top-section-wrapper">
+        <section id="top-section">
+          <img src="imgs/warningsign.svg" alt="warningsign" />
+          <div>
+            <h1><strong>ER DU OGSÅ TRÆT AF NUDLER OG HAVREGRYN?</strong></h1>
+            <p>Her er DIN guide til at overleve på SU</p>
+          </div>
+        </section>
+      </div>
+
+      <div id="art-news-wrapper">
+        <!-- sektion med artikler -->
+        <section id="artikel-sektion">
+          <article>
+            <div id="forsideimgs">
+              <img src="imgs/SimpleBook.svg" alt="bog" />
+            </div>
+            <div>
+              <h2>NØDGUIDE</h2>
+              <p>Er du helt på røven?<br />Frygt ej, klik nedenfor for en nødguide</p>
+              <a href="instruction.html">Se mere →</a>
+            </div>
+          </article>
+
+          <article>
+            <div id="forsideimgs">
+              <img src="imgs/vaegt.svg" alt="vaegt" />
+            </div>
+            <div>
+              <h2>SE DIT RÅDIGHEDSBELØB</h2>
+              <p>Udfyld balancen og få et overskueligt overblik over dit rådighedsbeløb</p>
+
+              <a href="register.html">Overblik →</a>
+            </div>
+          </article>
+
+          <article>
+            <div id="forsideimgs">
+              <img src="imgs/mad.svg" alt="mad" />
+            </div>
+            <div class="opskrifter">
+              <h2>BILLIGE OPSKRIFTER</h2>
+              <p>Få dine penge til at række længst muligt med lækre billige opskrifter</p>
+              <button popovertarget="opskrift_popover">Se mere →</button>
+
+              <div id="opskrift_popover" popover>
+                <button popovertarget="opskrift_popover">Luk</button>
+                <h4>BILLIGE OPSKRIFTER</h4>
+                <p>
+                  Billige opskrifter er en vigtig del af at få SU´en til at række længere. Ved at vælge simple retter med få ingredienser som pasta, ris, grøntsager og bælgfrugter kan du lave mættende og sund mad uden at bruge mange penge.
+                  <br /><br />Planlægning og det at lave større portioner, der kan spises over flere dage, gør det endnu nemmere at holde madbudgettet nede.
+                </p>
+
+                <ol>
+                  <li>
+                    <strong>One-pot pasta med grøntsager</strong><br />
+                    Kog pasta sammen med hakkede tomater, løg, hvidløg og fx gulerødder eller spinat i én gryde. Det er nemt, kræver få ingredienser og sparer både tid og opvask.
+                  </li>
+
+                  <img src="imgs/onepotpasta.webp" alt="onepotpasta" />
+
+                  <br />
+                  <li><strong>Tortillas med bønnefyld</strong><br />Brug kidneybønner eller sorte bønner som fyld sammen med majs, løg og krydderier. Server i tortillas med lidt salat - en billig og mættende vegetarret.</li>
+
+                  <img src="imgs/tortilla.webp" alt="tortilla" />
+                  <li>
+                    <strong>Kartoffel-porresuppe</strong><br />En billig og cremet suppe lavet på kartofler, porrer, løg og bouillon. Blend den for en glat konsistens og tilsæt evt. lidt fløde eller mælk. Den er billig, mættende og rækker til flere
+                    dage.
+                  </li>
+
+                  <img src="imgs/kartoffelsup.webp" alt="Kartoffel-porresuppe" />
+                </ol>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- sektion med breaking news -->
+
+        <section id="breaking-sektion">
+          <div class="breaking-news">
+            <div class="breaking-header">
+              <h1>HAR DU SET?</h1>
+            </div>
+          </div>
+
+          <div class="news-card">
+            <h3>Spis godt for under 50 kr. om dagen</h3>
+            <p>Små ændringer i dine indkøb kan gøre en stor forskel ...</p>
+            <button popovertarget="news_popover">Læs mere →</button>
+
+            <div id="news_popover" popover>
+              <button popovertarget="news_popover">Luk</button>
+              <h4>Det behøver ikke være dyrt at spise godt</h4>
+              <p>Det er muligt at spise både sundt og varieret uden at sprænge budgettet. Ved at planlægge dine måltider og vælge billige basisvarer som pasta, ris, bønner og sæsonens grøntsager, kan du holde dine madudgifter nede. <br /></p>
+
+              <ol>
+                <li>
+                  <strong>Pasta med tomatsovs og grøntsager </strong><br />
+                  En klassiker der er både billig og mættende. Brug hakkede tomater, løg, hvidløg og de grøntsager du har (fx gulerødder eller squash). Lav en stor portion, så du har til flere dage.
+                </li>
+
+                <img src="imgs/pastaret.webp" alt="pastaret" />
+
+                <br />
+                <li>
+                  <strong>Risret med kylling og frosne grøntsager</strong> <br />Kylling kan være billigt, hvis du køber det på tilbud. Steg det med ris og en pose frosne grøntsager – nemt, sundt og billigt. Kan også varieres med krydderier eller
+                  soja.
+                </li>
+
+                <img src="imgs/ris.webp" alt="risret" />
+
+                <br />
+                <li>
+                  <strong>Vegetarisk linsegryde</strong> <br />
+                  Linser er meget billige og fyldt med protein. Kog dem med hakkede tomater, løg, krydderier og evt. kokosmælk. Server med ris eller brød – giver mange portioner for få penge.
+                </li>
+
+                <img src="imgs/linsegryde.webp" alt="linsegryde" />
+              </ol>
+            </div>
+          </div>
+
+          <div class="news-card blue">
+            <h3>5 skjulte udgifter, der dræner din SU</h3>
+            <p>Du opdager dem måske ikke, men de koster dig hver måned...</p>
+            <button popovertarget="news_popover-2">Læs mere →</button>
+
+            <div id="news_popover-2" popover>
+              <button popovertarget="news_popover-2">Luk</button>
+              <h4>Her er 5 skjulte udgifter, der dræner din SU</h4>
+              <p>
+                Mange små udgifter kan hurtigt løbe op uden at du lægger mærke til det. <br />Abonnementer du ikke bruger, daglige kaffekøb, snacks på farten og impulskøb kan tilsammen koste flere hundrede kroner om måneden. <br />
+                <br />Ved at gennemgå dine faste udgifter og blive mere bevidst om dit forbrug, kan du frigøre penge uden at skulle spare hårdt.
+              </p>
+
+              <ul>
+                <li><strong>Abonnementer</strong> <em>(streaming, apps, fitness) du ikke bruger nok</em></li>
+                <br />
+                <li><strong>Kaffe og snacks på farten </strong> <em> - små beløb der hurtigt løber op </em></li>
+                <br />
+                <li><strong>Takeaway og hurtig mad</strong><em>flere gange om ugen</em></li>
+                <br />
+                <li><strong>Impulskøb</strong><em>(tøj, småting, online shopping)</em></li>
+                <br />
+                <li><strong>Gebyrer og ekstraudgifter</strong><em>(fx overtræk, levering eller mobile betalinger)</em></li>
+                <br />
+              </ul>
+            </div>
+          </div>
+
+          <div class="news-card">
+            <h3>Undgå disse budgetfejl</h3>
+            <p>Selv et simpelt budget kan gøre en stor forskel, men mange laver samme klassiske fejl...</p>
+            <button popovertarget="news_popover-3">Læs mere →</button>
+
+            <div id="news_popover-3" popover>
+              <button popovertarget="news_popover-3">Luk</button>
+              <h4>Undgå disse klassiske budgetfejl på SU</h4>
+              <p>Selv et simpelt budget kan gøre en stor forskel - men mange laver de samme klassiske fejl. Det kan være:</p>
+              <br />
+
+              <ul>
+                <li>
+                  <strong>Undervurderer faste udgifter</strong> <br />
+                  Mange glemmer små faste poster som abonnementer, transport eller forsikring, hvilket gør budgettet urealistisk.
+                </li>
+                <br />
+                <li><strong>Glemmer uforudsete udgifter</strong><br />Ting som tandlæge, studiebøger eller reparationer kan hurtigt vælte økonomien, hvis der ikke er sat penge af.</li>
+                <br />
+                <li><strong>Følger ikke op på budgettet</strong><br />Det er ikke nok at lave et budget én gang - hvis du ikke tjekker og justerer det løbende, mister du hurtigt overblikket.</li>
+                <br />
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- sektion med accordion -->
+    </main>
+
+    <footer>
+      <nav>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+          <li><a href="#">link</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
